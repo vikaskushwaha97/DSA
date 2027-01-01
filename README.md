@@ -37,6 +37,7 @@ Covers arrays, linked lists, stacks, queues, graphs, trees, and dynamic programm
 ## Array
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/vikaskushwaha97/DSA/tree/master/0053-maximum-subarray) |
 | [0136-single-number](https://github.com/vikaskushwaha97/DSA/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/vikaskushwaha97/DSA/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/vikaskushwaha97/DSA/tree/master/0198-house-robber) |
@@ -60,6 +61,7 @@ Covers arrays, linked lists, stacks, queues, graphs, trees, and dynamic programm
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/vikaskushwaha97/DSA/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/vikaskushwaha97/DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/vikaskushwaha97/DSA/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/vikaskushwaha97/DSA/tree/master/0198-house-robber) |
@@ -92,6 +94,7 @@ Covers arrays, linked lists, stacks, queues, graphs, trees, and dynamic programm
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/vikaskushwaha97/DSA/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/vikaskushwaha97/DSA/tree/master/0169-majority-element) |
 ## Sorting
 |  |

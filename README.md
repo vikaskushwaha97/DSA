@@ -29,6 +29,7 @@ Covers arrays, linked lists, stacks, queues, graphs, trees, and dynamic programm
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/vikaskushwaha97/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0169-majority-element](https://github.com/vikaskushwaha97/DSA/tree/master/0169-majority-element) |
 ## Backtracking
 |  |
 | ------- |
@@ -37,6 +38,7 @@ Covers arrays, linked lists, stacks, queues, graphs, trees, and dynamic programm
 |  |
 | ------- |
 | [0136-single-number](https://github.com/vikaskushwaha97/DSA/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/vikaskushwaha97/DSA/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/vikaskushwaha97/DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/vikaskushwaha97/DSA/tree/master/0213-house-robber-ii) |
 | [0746-min-cost-climbing-stairs](https://github.com/vikaskushwaha97/DSA/tree/master/0746-min-cost-climbing-stairs) |
@@ -87,4 +89,20 @@ Covers arrays, linked lists, stacks, queues, graphs, trees, and dynamic programm
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/vikaskushwaha97/DSA/tree/master/1672-richest-customer-wealth) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/vikaskushwaha97/DSA/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/vikaskushwaha97/DSA/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/vikaskushwaha97/DSA/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/vikaskushwaha97/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->

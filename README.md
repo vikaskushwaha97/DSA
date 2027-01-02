@@ -30,6 +30,7 @@ Covers arrays, linked lists, stacks, queues, graphs, trees, and dynamic programm
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/vikaskushwaha97/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0169-majority-element](https://github.com/vikaskushwaha97/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/vikaskushwaha97/DSA/tree/master/0229-majority-element-ii) |
 ## Backtracking
 |  |
 | ------- |
@@ -42,6 +43,7 @@ Covers arrays, linked lists, stacks, queues, graphs, trees, and dynamic programm
 | [0169-majority-element](https://github.com/vikaskushwaha97/DSA/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/vikaskushwaha97/DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/vikaskushwaha97/DSA/tree/master/0213-house-robber-ii) |
+| [0229-majority-element-ii](https://github.com/vikaskushwaha97/DSA/tree/master/0229-majority-element-ii) |
 | [0746-min-cost-climbing-stairs](https://github.com/vikaskushwaha97/DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/vikaskushwaha97/DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/vikaskushwaha97/DSA/tree/master/1470-shuffle-the-array) |
@@ -100,12 +102,15 @@ Covers arrays, linked lists, stacks, queues, graphs, trees, and dynamic programm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/vikaskushwaha97/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/vikaskushwaha97/DSA/tree/master/0229-majority-element-ii) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/vikaskushwaha97/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/vikaskushwaha97/DSA/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/vikaskushwaha97/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/vikaskushwaha97/DSA/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
